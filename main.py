@@ -74,6 +74,29 @@ def add_employee():
     print(f"Salary: {salary}")
 
 
+# Feature 2: View Employees
+def view_employees():
+
+    print("\n========== EMPLOYEE DETAILS ==========")
+
+    # Check whether employee records exist
+    if not employees:
+        print("No employees found!")
+        return
+
+    # Display all employee records
+    for employee in employees:
+
+        print("\n--------------------------------")
+        print(f"Employee ID: {employee['id']}")
+        print(f"Employee Name: {employee['name']}")
+        print(f"Department: {employee['department']}")
+        print(f"Salary: {employee['salary']}")
+
+    print("\n--------------------------------")
+    print(f"Total Employees: {len(employees)}")
+
+
 def main():
 
     print("Welcome to Employee Management System!")
@@ -88,7 +111,7 @@ def main():
             add_employee()
 
         elif choice == "2":
-            print("View Employees feature is coming soon!")
+            view_employees()
 
         elif choice == "3":
             print("Search Employee feature is coming soon!")
