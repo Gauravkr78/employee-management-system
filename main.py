@@ -23,6 +23,10 @@ def add_employee():
 
     employee_id = input("Enter Employee ID: ").strip()
 
+    if not employee_id:
+        print("Error: Employee ID cannot be empty!")
+        return
+
     # Check whether employee ID already exists
     for employee in employees:
         if employee["id"] == employee_id:
@@ -30,7 +34,16 @@ def add_employee():
             return
 
     employee_name = input("Enter Employee Name: ").strip()
+
+    if not employee_name:
+        print("Error: Employee name cannot be empty!")
+        return
+
     department = input("Enter Department: ").strip()
+
+    if not department:
+        print("Error: Department cannot be empty!")
+        return
 
     try:
         salary = float(input("Enter Salary: "))
